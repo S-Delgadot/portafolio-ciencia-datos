@@ -8,3 +8,6 @@
 
 ![alt text](Img/07_tabla_dinamica.PNG)
 3. Technician representan el grupo mayor de la muestra con 3,073 registros, superando en 147 personas a los Doctores, que forman el grupo más pequeño con 2,926 registros.
+
+![alt text](Img/07_tabla_dinamica_2.PNG)
+4. Todas las ocupaciones en general tienen un rango de edad de 18 a 80 años, en ambos géneros se mantiene la edad mínima, pero se tienen ligeras variaciones en la edad máxima según el grupo específico.
