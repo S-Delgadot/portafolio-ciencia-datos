@@ -25,4 +25,4 @@ Es una pregunta **exploratoria**.
 
 ## Beneficiarios y decisión que apoya
 
-La respuesta sirve al paciente para evaluar si su actividad física es la adecuada y tomar decisiones sobre su nivel de actividad física.
+La respuesta sirve a la poblacion del estudio para evaluar si su actividad física es la adecuada y si influye en desordenes del sueño.
