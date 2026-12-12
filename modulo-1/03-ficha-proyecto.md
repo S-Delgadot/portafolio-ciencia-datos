@@ -13,7 +13,7 @@ Se utiliza el dataset **Lifestyle and Sleep Patterns**, obtenido de Kaggle:
 ### Tipo de pregunta
 
 Es una pregunta **exploratoria**.
-**Se busca identificar patrones sin establecer causalidad**
+Se busca identificar patrones sin establecer causalidad
 
 ## Variables principales
 
