@@ -15,3 +15,9 @@
 
   ¿Cuántos son estudiantes?
 ![alt text](Img/05_pregunta_img.png)
+
+## Primeras respuestas 
+* **Expectativa:** Se esperaba que los pacientes con trastornos del sueño presentaran un promedio menor de minutos de actividad física (`Physical_Activity_Minutes`).
+
+* **Datos (Filtro + Barra de estado):** Al filtrar la tabla por tipo de trastorno del sueño y seleccionar las columnas numéricas, la barra de estado muestra que el promedio de actividad física es prácticamente igual en promedio 50 min en todos los grupos, mientras que `Stress_Level` y `Sleep_Duration` sí presentan diferencias marcadas.
+* **Comparación:** El filtrado confirma que la actividad física por sí sola no diferencia los grupos en esta tabla ordenada.
