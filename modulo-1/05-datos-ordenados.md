@@ -12,7 +12,7 @@
 
 - **Una pregunta sencilla de tu proyecto respondida con ordenar o filtrar**
 
-  ¿Cuántos son estudiantes?
+  ¿Cuántos pacientes tienen un trastorno del sueño?
 ![alt text](../Img/05_pregunta_img.png)
 
 ## Primeras respuestas 
