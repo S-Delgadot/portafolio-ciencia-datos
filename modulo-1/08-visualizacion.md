@@ -1,21 +1,21 @@
-# Visualización
+# Principios de visualización
 
-## Gráfico 1
+## Gráfico 1: Nivel de estrés promedio según trastorno del sueño
 
-Estudiantes, analistas e ingenieros sin problemas de sueño lideran la actividad física, mientras que los investigadores con problema de sueño registran el mínimo
-
-### Antes
-![alt text](<Img/08_Grafica 2_antes.png>)
-
-### Después
-![alt text](<Img/08_Grafica 2_despues.png>)
-
-## Grafica 2
-
-El tiempo de actividad física se mantiene estable en promedio 50 minutos sin importar la profesión o problema de sueño.
+* **Pregunta que responde:** ¿Cómo varía el nivel promedio de estrés entre las personas con y sin trastornos del sueño?
 
 ### Antes
-![alt text](<Img/08_Grafica 1_antes.png>)
+![alt text](<../Img/08_Grafica 1_antes.png>)
 
 ### Después
-![alt text](<Img/08_Grafica 1_despues.png>)
+![alt text](<../Img/08_Grafica 1_despues.png>)
+
+## Gráfico 2: Actividad física diaria promedio según trastorno del sueño
+
+* **Pregunta que responde:** ¿Existe diferencia en los minutos diarios de actividad física entre quienes padecen un trastorno del sueño y quienes no?
+
+### Antes
+![alt text](<../Img/08_Grafica 2_antes.png>)
+
+### Después
+![alt text](<../Img/08_Grafica 2_despues.png>)
