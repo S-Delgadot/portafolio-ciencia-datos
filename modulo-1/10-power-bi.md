@@ -5,7 +5,7 @@
 
 Se importó el archivo `Sleep_health_and_lifestyle_dataset_full.xlsx` desde el origen de datos de Excel.
 
-![alt text](../Img/10_PBI_vista_tabla.png)
+![alt text](Img/10_PBI_vista_tabla.png)
 
 
 ## 2. Página del informe: Storyboard completo (3 visuales + recomendación)
@@ -19,8 +19,8 @@ Se importó el archivo `Sleep_health_and_lifestyle_dataset_full.xlsx` desde el o
 
 4. **Cuadro de texto :** Recomendación directa al participante: *«Si tu nivel de estrés supera los 7 puntos, prioriza una rutina diaria de manejo del estrés.»*
 
-![Página Historia](../Img/10_PBI_pagina_historia.png)
+![Página Historia](Img/10_PBI_pagina_historia.png)
 
 ## Archivo del proyecto
 
-El reporte editable se encuentra en [Proyecto_sleep.pbix](../archivos/Proyecto_sleep.pbix).
+El reporte editable se encuentra en [proyecto_sleep.pbix](archivos/proyecto_sleep.pbix).

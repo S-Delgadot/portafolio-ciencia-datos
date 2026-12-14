@@ -55,15 +55,15 @@ Siguiendo la estructura de **Inicio → Desarrollo → Final** y asegurando que 
 1. **Cuadro 1 :**
    * **Título:** *6 de cada 10 participantes del estudio presentan algún trastorno del sueño*
    * **Gráfico a utilizar:** **Número grande** 
-![alt text](../Img/09_cuadro1.png)
+![alt text](Img/09_cuadro1.png)
 2. **Cuadro 2 :**
    * **Título:** *Hacer más minutos de ejercicio no evita los trastornos del sueño*
    * **Gráfico a utilizar:** **Barras ordenadas** 
-![alt text](../Img/09_cuadro2.png)
+![alt text](Img/09_cuadro2.png)
 3. **Cuadro 3 :**
    * **Título:** *Tu nivel de estrés se duplica cuando hay insomnio*
    * **Gráfico a utilizar:** **Barras ordenadas** 
-![alt text](../Img/09_cuadro3.png)
+![alt text](Img/09_cuadro3.png)
 4. **Cuadro 4 :**
    * **Título:** *Si tu nivel de estrés supera los 7 puntos, prioriza una rutina de relajación diaria desde esta semana*
    * **Gráfico a utilizar:** **Diapositiva de cierre con la recomendación** 

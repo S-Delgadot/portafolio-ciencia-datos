@@ -19,7 +19,7 @@
   1. **Gráfico de columnas agrupadas:** Compara el `Estrés promedio`  en color de acento el grupo con **Trastorno de sueño**.
   2. **Gráfico de columnas agrupadas:** Compara el `Sueño promedio`  por tipo de trastorno.
 
-![Página Tablero interactivo en Power BI](../Img/11_PBI_pagina_tablero.png)
+![Página Tablero interactivo en Power BI](Img/11_PBI_pagina_tablero.png)
 
 ---
 

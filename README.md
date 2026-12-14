@@ -32,11 +32,11 @@ El proyecto siguió la ruta completa del analista a lo largo del Módulo 1:
 * **Estrés y horas de sueño:** El nivel promedio de estrés se duplica en quienes padecen **Trastorno de sueño** y la duración del sueño disminuye en **2 horas**.
 
 ## Dashboard
-Se desarrolló el informe interactivo en Power BI Desktop ([`modulo-1/archivos/proyecto-sueno.pbix`](modulo-1/archivos/proyecto-sueno.pbix)) dividido en dos páginas:
+Se desarrolló el informe interactivo en Power BI Desktop ([`modulo-1/archivos/proyecto_sleep.pbix`](modulo-1/archivos/proyecto_sleep.pbix)) dividido en dos páginas:
 * **`Historia`:** Presenta los 4 cuadros del storyboard con títulos orientados al hallazgo y la recomendación final.
 * **`Tablero`:** Permite filtrar por diagnóstico (`Sleep_Disorder`) y género (`Gender`) para consultar dinámicamente las medidas DAX (`Estrés promedio`, `Sueño promedio` y `Participantes`).
 
-![Página Tablero interactivo en Power BI](modulo-1/img/pbi-pagina-tablero.png)
+![Página Tablero interactivo en Power BI](modulo-1/Img/11_PBI_pagina_tablero.png)
 
 ## Consideraciones éticas
 * **Privacidad y datos sensibles:** Aunque el dataset no contiene nombres directos, incluye indicadores de salud (`Sleep_Disorder`, `BMI`, `Stress_Level`) considerados **datos personales sensibles** (Art. 2, fr. VI de la LFPDPPP, 2025). Para evitar la reidentificación indirecta mediante el cruce de variables como `Age`, `Gender` y `BMI` (Art. 2, fr. V), los resultados se muestran de forma agregada.

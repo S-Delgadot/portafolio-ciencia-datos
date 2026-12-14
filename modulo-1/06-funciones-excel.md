@@ -17,4 +17,4 @@
 | Máximo | 128.30 |
 | Desviación estándar | 19.87 |
 
-![alt text](../Img/06_resumen.PNG)
+![alt text](Img/06_resumen.PNG)
